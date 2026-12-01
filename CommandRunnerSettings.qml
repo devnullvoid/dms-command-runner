@@ -3,6 +3,7 @@ import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
 import qs.Services
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -83,7 +84,7 @@ PluginSettings {
                 color: Theme.surfaceVariantText
             }
 
-            DankTextField {
+            DTextField {
                 id: terminalField
                 width: parent.width
                 placeholderText: "kitty"
@@ -102,7 +103,7 @@ PluginSettings {
                 color: Theme.surfaceVariantText
             }
 
-            DankTextField {
+            DTextField {
                 id: execFlagField
                 width: parent.width
                 placeholderText: "-e"
@@ -147,7 +148,7 @@ PluginSettings {
             anchors.verticalCenter: parent.verticalCenter
         }
 
-        DankTextField {
+        DTextField {
             id: historyField
             width: 80
             placeholderText: "20"
@@ -168,7 +169,7 @@ PluginSettings {
         }
     }
 
-    DankButton {
+    DButton {
         text: "Clear Command History"
         iconName: "delete"
         backgroundColor: Theme.error
