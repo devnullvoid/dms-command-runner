@@ -3,6 +3,7 @@
   "name": "Command Runner",
   "description": "Execute shell commands directly from the launcher",
   "version": "1.4.2",
+  "requires_dms": ">=2.0.0",
   "author": "devnullvoid",
   "icon": "terminal",
   "type": "launcher",
